@@ -46,7 +46,7 @@ async function ensureAdminExists() {
     // Create admin user
     const adminData = {
       email: "admin011@gmail.com",
-      password: "123456",
+      password: "987654321",
       name:  "Super Admin",
       role: "admin",
       phone: "",
